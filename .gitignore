@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+*.aps
+*.pdb
+*.ilk
+*.log
+*.tlog
